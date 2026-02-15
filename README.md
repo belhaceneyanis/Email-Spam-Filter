@@ -8,7 +8,7 @@ The system accepts raw text data as input, preprocesses it, and then applies a s
 
 Data Cleaning & Preprocessing
 
-Text Vectorization (Bag of Words/TF-IDF)
+Text Vectorization 
 
 Training of Machine Learning Models using Scikit-learn
 
